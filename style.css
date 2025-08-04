@@ -1,0 +1,52 @@
+#cabecario {
+    background-color: navy;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+
+.login {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 25px;
+    text-align: center;
+    padding: 50px;
+}
+
+.senha {
+    font-weight: bold;
+    font-size: 25px;
+    text-align: center;
+    padding: 50px;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1, 5;
+
+}
+
+#vazio {
+    background-color: rgb(255, 255, 255);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+#git {
+    font-weight: bold;
+    font-size: 25px;
+    text-align: center;
+    padding: 50px;
+}
+
+#barra {
+    background-color: rgb(255, 255, 255);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+input[type="text"] {
+    border-radius: 10px;
+    border-color: rgb(255, 0, 0) ;
+}
